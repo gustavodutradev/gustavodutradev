@@ -2,7 +2,7 @@
 
 Full-Stack Developer building data-driven systems in financial environments. I ship end-to-end — from database schema to production deploy — often as the only technical person in the room.
 
-**Currently:** Full-Stack Developer at Top Investment Group · Belo Horizonte, Brazil
+**Currently:** Full-Stack Developer / Software Engineer 
 **Open to:** Mid-level Full-Stack, Backend, or Frontend roles (remote, BR or international)
 
 ---
